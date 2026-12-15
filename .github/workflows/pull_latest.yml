@@ -138,6 +138,7 @@ jobs:
 
           cd "$EXTRACTED_ROOT"
           zip -r "/tmp/$ZIP_NAME" "$LATEST_VERSION/ADU_Test_Builds" -i "*.xml"
+          zip -r "/tmp/$ZIP_NAME" "$LATEST_VERSION" -i "*.md"
           echo "Zip size: $(du -h /tmp/$ZIP_NAME | cut -f1)"
 
           echo "ZIP_PATH=/tmp/$ZIP_NAME" >> $GITHUB_ENV
