@@ -121,6 +121,14 @@ jobs:
             exit 1
           fi
 
+          ADU_TEST_BUILDS_DIR="$VERSION_DIR/ADU_TEST_BUILDS"
+          if [ ! -d "$ADU_TEST_BUILDS_DIR" ]; then
+            echo "ERROR: Folder $ADU_TEST_BUILDS_DIR not found in source repo at tag $RELEASE_TAG"
+            echo "Available top-level dirs:"
+            ls "$EXTRACTED_ROOT/"
+            exit 1
+          fi
+
           echo "Contents of $LATEST_VERSION/ in source repo:"
           find "$VERSION_DIR" -type f | sort
 
@@ -129,7 +137,7 @@ jobs:
           echo "ZIP_NAME=$ZIP_NAME" >> $GITHUB_ENV
 
           cd "$EXTRACTED_ROOT"
-          zip -r "/tmp/$ZIP_NAME" "$LATEST_VERSION/"
+          zip -r "/tmp/$ZIP_NAME" "$LATEST_VERSION/ADU_TEST_BUILDS" -i "*.xml"
           echo "Zip size: $(du -h /tmp/$ZIP_NAME | cut -f1)"
 
           echo "ZIP_PATH=/tmp/$ZIP_NAME" >> $GITHUB_ENV
