@@ -19,6 +19,6 @@ Public availability of firmware or related materials does not grant permission f
  
 Firmware is intended for use only with compatible Eaton products and is subject to the applicable Eaton End User License Agreement (EULA).
  
-Please review the End User License Agreement before downloading, installing, or using any firmware.
+Please review the [End User License Agreement](Eaton_Public_Firmware_EULA-AbleEdge_Firmware.md) before downloading, installing, or using any firmware.
  
 If you do not agree to the applicable terms of the EULA, please refrain from downloading, installing, or using the firmware, and contact Eaton for guidance on safely discontinuing use or removing the firmware, as appropriate. If you intend to distribute the firmware to another party, including in connection with installation or update services, you must obtain Eaton's prior written approval.
