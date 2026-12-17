@@ -4,13 +4,13 @@ CAREFULLY READ THIS END USER LICENSE AGREEMENT FOR PRODUCT SOFTWARE.  BY DOWNLO
 
 This End User License Agreement (the “Agreement”) governs Your access to and use of Product Software (defined below), however acquired, including via an Eaton-authorized distribution channel or Public Repository (as defined herein).  This Agreement is by and between Eaton Corporation and the individual or entity (corporation, limited liability company, limited partnership, etc.) that accepts or activates the license for the Product Software or directs or requests such license acceptance or activation on its behalf (“You,” or “Your”). For the purposes of this Agreement, any reference to “Eaton” shall include Eaton Corporation, its holding company, its affiliates and subsidiaries. Where a separately executed agreement governs the same Product Software, Section 19.2 controls.
 
-1.	<ins>Definitions</ins>.  Terms not otherwise defined herein shall have the following meanings:
+1.	**<ins>Definitions</ins>**.  Terms not otherwise defined herein shall have the following meanings:
 
 “Aggregate Data” means aggregated and anonymized Customer Data. 
 
 “Channel Partner” means an authorized distributor or reseller of the Product Software.
 
-**“**Documentation**”** ****means user manuals, online help files, technical manuals, and other materials published or otherwise made available by Eaton which describe the Product Software and its uses, features, specifications, and/or technical requirements.
+“<ins>Documentation</ins>” ****means user manuals, online help files, technical manuals, and other materials published or otherwise made available by Eaton which describe the Product Software and its uses, features, specifications, and/or technical requirements.
 
 **“**Eaton Hardware**”** ****means the Eaton product provided by Eaton to You, in which the Product Software is installed, embedded or incorporated, with which the Product Software is designed to operate, or to which the Product Software pertains as described in the Documentation.	
 
