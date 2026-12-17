@@ -1,8 +1,5 @@
-<div align="center>
+# END USER LICENSE AGREEMENT FOR ABLE EDGE FIRMWARE
 
-END USER LICENSE AGREEMENT FOR ABLE EDGE FIRMWARE
-
-</div>
 CAREFULLY READ THIS END USER LICENSE AGREEMENT FOR PRODUCT SOFTWARE.  BY DOWNLOADING, INSTALLING AND/OR USING THIS PRODUCT SOFTWARE, YOU AGREE TO BE BOUND BY THIS END USER LICENSE AGREEMENT AND REPRESENT THAT YOU ARE DULY AUTHORIZED TO ACCEPT THIS END USER LICENSE AGREEMENT ON BEHALF OF YOUR ORGANIZATION. IF YOU DO NOT AGREE TO THE TERMS OF THIS END USER LICENSE AGREEMENT, DO NOT DOWNLOAD, INSTALL OR USE THE PRODUCT SOFTWARE. EXCEPT AS EXPRESSLY STATED HEREIN, THIS END USER LICENSE AGREEMENT DOES NOT APPLY TO THE PURCHASE, DELIVERY, OR OTHER MAINTENANCE OR SUPPORT SERVICES FOR OTHER EATON PRODUCTS OR SERVICES, INCLUDING EATON HARDWARE, WHICH SHALL BE GOVERNED BY THE TERMS OF THE SEPARATE AGREEMENT FOR SUCH EATON PRODUCTS AND SERVICES. 
 
 This End User License Agreement (the “Agreement”) governs Your access to and use of Product Software (defined below), however acquired, including via an Eaton-authorized distribution channel or Public Repository (as defined herein).  This Agreement is by and between Eaton Corporation and the individual or entity (corporation, limited liability company, limited partnership, etc.) that accepts or activates the license for the Product Software or directs or requests such license acceptance or activation on its behalf (“You,” or “Your”). For the purposes of this Agreement, any reference to “Eaton” shall include Eaton Corporation, its holding company, its affiliates and subsidiaries. Where a separately executed agreement governs the same Product Software, Section 19.2 controls.
