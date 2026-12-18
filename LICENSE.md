@@ -12,7 +12,7 @@ Access to and use of the Firmware are strictly limited to entities authorized by
 
 ## End User License Agreement (EULA)
 
-Use of the Firmware is subject to the terms and conditions set forth in the [Brightlayer Product Software End User License Agreement (“EULA”)](https://www.electrical.eaton.com/us/en-us/company/policies-and-statements/digital-offers/end-user-license-agreement-for-product-software.html).  You are required to review and accept the EULA before any use of any materials provided in this repository.
+Use of the Firmware is subject to the terms and conditions set forth in the [Brightlayer Product Software End User License Agreement (“EULA”)](Eaton_Public_Firmware_EULA-AbleEdge_Firmware.md).  You are required to review and accept the EULA before any use of any materials provided in this repository.
 
 © Eaton Corporation 2025. All rights reserved.
 
